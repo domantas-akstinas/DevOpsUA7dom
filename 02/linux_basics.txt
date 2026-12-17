@@ -13,4 +13,10 @@ mkdir -p "My Notes"
 cd ~/homework/"My Notes"
 cd ..
 cd My\ Notes
+TASK 9:
+touch report{1,2,3}.txt data.csv notes.md
+ls *.txt
+ls report?.txt
+echo rm report[12].txt
+rm report[12].txt
 
