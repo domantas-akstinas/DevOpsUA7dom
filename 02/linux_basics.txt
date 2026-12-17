@@ -1,4 +1,16 @@
+TASK 7:
 ls -S # ls option that sorts by size
 cp -i # cp option that asks before overwriting
 wc -w filename # Counts the number of words in the file
 type cd # cd is a shell builtin
+TASK 8:
+cd ~/homework
+cd /var/log
+cd -
+cd ../../../etc
+cd ~/homework
+mkdir -p "My Notes"
+cd ~/homework/"My Notes"
+cd ..
+cd My\ Notes
+
